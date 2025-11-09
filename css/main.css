@@ -1,0 +1,211 @@
+@font-face {
+    font-family: "vazir";
+    src: url("../fonts/vazir/Vazir-Bold-FD-WOL.woff") format("woff2"),
+        url("../fonts/vazir/Vazir-Bold-FD-WOL.woff") format("woff"),
+        url("../fonts/vazir/Vazir-Bold-FD-WOL.ttf") format("truetype");
+}
+body{
+    font-family:'vazir'!important;
+}
+/*utility/////////*/
+.hover-grow{
+  transition: all 0.5s;
+}
+.hover-grow:hover{
+    transform: scale(1.1);
+}
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p{
+    line-height: 2!important;
+}
+a{
+    text-decoration: none;
+}
+/* header////////////// */
+.header-scrolled{
+    background-color: #fff;
+    box-shadow: 0px 2px 20px rgb(1 41 112 / 10%);
+}
+.header{
+    transition: all 0.5s;
+    padding: 20px 0;
+}
+.intro{
+    height: 100vh;
+    width: 100%;
+    background: url(../images/intro/intro-bg.png) top center no-repeat;
+    background-size: cover;
+}
+@media(max-width:992px){
+    .header{
+        background-color: #fff;
+    }
+}
+/* ///////////////aboat/////////////// */
+.content{
+    background-color: #f6f9ff;
+    padding: 40px;
+}
+/* ////////////counts/////////// */
+.counts i{
+    font-size: 42px;
+
+}
+.counts i.blue{
+ color: #4154f1;
+    
+}
+.counts i.red{
+    color: #bb0852;
+       
+   }
+   .counts i.orange{
+    color: #ee6c20
+       
+   }
+   .counts i.green{
+    color: #15be56;
+       
+   }
+   /* /////////////////featuers/////////////////// */
+   .featuers i{
+    color: #4154f1;
+    font-size: 44px;
+   }
+   /* //////////////servisebox//////////////////// */
+   .services .service-box{
+    box-shadow: 0px 0 30px rgba(1,41,112,0.08);
+    padding: 60px 30px;
+    text-align: center;
+    border-radius: 5px;
+    transition: all .5s;
+   }
+   .services .service-box i{
+    font-size: 36px;
+    padding: 20px;
+    line-height: 0;
+    display:inline-block;
+    border-radius: 4px;
+    }
+   .services.service-box .read-more .icon{
+    font-size:18px;
+    line-height:0;
+    margin-left:.4rem;
+    padding:0;
+   }
+   .services .service-box .read-more{
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    display: flex;
+   }
+   .services .service-box.blue{
+    border-bottom: 3px solid #2db6fa;
+   }
+   .services .service-box.blue .icon{
+    color: #2db6fa;
+    background: #dbf3fe;
+   }
+   .services .service-box.blue .read-more{
+    color: #2db6fa;
+    }
+    .services .service-box.blue:hover{
+        background: #2db6fa;
+        color: #fff;
+    }
+    .services .service-box:hover .read-more{
+        color: #fff;
+    }
+    .services .service-box:hover .icon{
+        background-color: #fff;
+    }
+
+/* //////////////////service-box-orange///////////////////// */
+    .services .service-box.orange{
+        border-bottom: 3px solid #f68c09;
+       }
+       .services .service-box.orange .icon{
+        color: #f68c09;
+        background:#fff;
+       }
+       .services .service-box.orange .read-more{
+        color: #f68c09;
+        }
+        .services .service-box.orange:hover{
+            background: #f68c09;
+            color: #fff;
+        }
+        .services .service-box:hover .read-more{
+            color: #fff;
+        }
+ 
+        /* //////////////////service-box-green///////////////////// */
+    .services .service-box.green{
+        border-bottom: 3px solid #08da42;
+       }
+       .services .service-box.green .icon{
+        color: #08da42;
+        background:#fff;
+       }
+       .services .service-box.green .read-more{
+        color: #08da42;
+        }
+        .services .service-box.green:hover{
+            background: #08da42;
+            color: #fff;
+        }
+        .services .service-box:hover .read-more{
+            color: #fff;
+        }
+        /* ////////////////pricing/////////////////// */
+        .pricing .card{
+            transition:all 0.3s;
+        }
+        .pricing .card :hover{
+            transform: scale(1.1);
+        }
+        /* contact */
+        .contact .info-box{
+            background-color: #fafbff;
+            padding: 30px;
+        }
+        .contact .info-box i{
+         font-size: 38px;
+         line-height: 0;
+         color: #4154f1;
+        }
+        .contact .info-box .cellphone{
+         direction: ltr;
+         text-align: right;
+           } 
+        .contact-form{
+            background-color: #fafbff;
+            padding: 30px;
+            height: 100%;
+        }   
+        /* footer */
+        .footer.social-link i{
+           font-size: 20px;
+           color: rgba(1, 41, 112, 0.5);
+        }
+        .footer hr{
+            width: 70%;
+            height: 5px;
+        }
+        .footer .footer-link a{
+            color: #000; ;
+        }
+        .footer .footer-link i{
+            font-size: 8px;
+        }
